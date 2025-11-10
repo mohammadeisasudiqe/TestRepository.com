@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> -->
+    <title>Form</title>
+  </head>
+  <body>
+    <form
+      name="form"
+      action="https://www.youtub.com"
+      target="_blank"
+      method="get"
+    >
+      <br />
+      <table align="center" border="1">
+        <tr>
+          <th>Label</th>
+          <th>Input</th>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <img
+              src="./Debugging.png"
+              alt="picture not found"
+              width="400"
+              height="200"
+              title="debugging proccess"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="username">User Name</label>
+          </td>
+          <td>
+            <input
+              type="text"
+              name="usename"
+              id="username"
+              placeholder="Enter UserName"
+              required
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="lastname">LastName</label>
+          </td>
+          <td>
+            <input
+              type="text"
+              name="lastname"
+              id="lastname"
+              placeholder="Enter LastName"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="fathername">Father Name</label></td>
+          <td>
+            <input
+              type="text"
+              name="fathername"
+              id="fathername"
+              placeholder="Enter FatherName"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="NID"> NID</label></td>
+          <td>
+            <input type="number" name="NID" id="NID" max="100" step="5" />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="gender"> Gender</label></td>
+          <td>
+            Male<input type="checkbox" name="gender" id="gender" checked />
+            Female<input type="checkbox" name="gender" id="gender" />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="phoneNumber"> Phone Number</label>
+          </td>
+          <td>
+            <input type="number" name="phone" id="phone" value="+93 " />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="gmail">E-mail</label>
+          </td>
+          <td>
+            <input type="email" name="email" id="email" />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="date">Date</label>
+          </td>
+          <td>
+            <input type="date" name="date" id="date" />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="file">Upload CV</label></td>
+          <td>
+            <input type="file" name="cv" id="cv" accept=".pdf" />
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" align="center">
+            <button>Submit</button>
+          </td>
+        </tr>
+      </table>
+      <video
+        src="./java.mp4"
+        controls
+        muted
+        loop
+        poster="./Debugging.png"
+        width="400"
+      ></video>
+      <iframe src="./java.mp4" frameborder="0"></iframe>
+      <a href="https://wwww.youtub.com" target="_blank">youtub</a>
+    </form>
+  </body>
+</html>
